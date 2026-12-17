@@ -1,0 +1,73 @@
+{
+  "train_data": "data/train.parquet",
+  "test_data": "data/test.parquet",
+  "variable_types": "data/variable_dtype",
+       "variables": [
+       "Age",
+       "Male sex",
+       "NGAL",
+       "Cystatin C",
+       "Creatinine",
+       "Endostatin",
+       "VCAM-1",
+       "ICAM-1",
+       "Albumin",
+       "Calprotectin",
+       "CRP",
+       "Procalcitonin",
+       
+       "Body temperature",
+       "Pre-ICU hosp. LoS",
+       "Urine output",
+       "Blood pH",
+       "BMI",
+       "WBC",
+       "Lactate",
+       "Thrombocytes",
+       "Bilirubin", 
+       "Mean arterial pressure",
+       "Systolic blood pressure",
+       "Respiratory support",
+       "Respiratory disease", 
+       "Liver disease", 
+       "Malignancy",
+       "Renal disease",
+       "Diabetes",
+       "Cardiovascular disease",
+       "Immunosuppression",
+       "Dobutamine",
+       "Levosimendan",
+       "Vasopressin",
+       "Dopamine",
+       "Adrenaline",
+       "Noradrenaline"
+       ],
+       
+    
+  "categorical":[
+       "Male sex",
+       "Respiratory support",
+       "Respiratory disease", 
+       "Liver disease", 
+       "Malignancy",
+       "Renal disease",
+       "Diabetes",
+       "Cardiovascular disease",
+       "Immunosuppression",
+       "Dobutamine",
+       "Levosimendan",
+       "Vasopressin",
+       "Dopamine",
+       "Adrenaline",
+       "Noradrenaline"
+  ],
+
+    "target": "True sepsis",
+    "foundation_models": {
+      "models": {
+        "real_tabpfn": {
+          "model_path": "models/foundation_checkpoints/real_tabpfn.ckpt"
+        }
+      }
+    }
+}
